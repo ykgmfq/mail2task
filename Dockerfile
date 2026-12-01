@@ -1,4 +1,4 @@
-FROM python:3.14-alpine
+FROM python:3.15-alpine
 
 # Version is single-sourced from git tags (hatch-vcs). The build context does
 # not include .git, so pass the resolved version in via SETUPTOOLS_SCM_PRETEND_VERSION
