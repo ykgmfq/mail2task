@@ -14,11 +14,11 @@ jobs:
     steps:
       - name: Read the update details
         id: meta
-        uses: dependabot/fetch-metadata@v2
+        uses: dependabot/fetch-metadata@v3
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Enable auto-merge for non-major updates
         run: .github/scripts/automerge-dependabot.sh
